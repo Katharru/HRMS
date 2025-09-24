@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="none" name="Failed suite [Suite]">
+  <listeners>
+    <listener class-name="utilities.Report"/>
+  </listeners>
+  <test parallel="none" name="Test(failed)" preserve-order="true">
+    <classes>
+      <class name="Script.PayrollProcessingTest">
+        <methods>
+          <include name="MethodSetup"/>
+        </methods>
+      </class> <!-- Script.PayrollProcessingTest -->
+      <class name="Script.Payroll_SalaryStructure">
+        <methods>
+          <include name="MethodSetup"/>
+        </methods>
+      </class> <!-- Script.Payroll_SalaryStructure -->
+      <class name="Script.BenifiteTest">
+        <methods>
+          <include name="MethodSetup"/>
+        </methods>
+      </class> <!-- Script.BenifiteTest -->
+      <class name="Script.LeaveTest">
+        <methods>
+          <include name="MethodSetup"/>
+          <include name="DeleteLeave"/>
+        </methods>
+      </class> <!-- Script.LeaveTest -->
+      <class name="Script.ComplianceTest">
+        <methods>
+          <include name="MethodSetup"/>
+        </methods>
+      </class> <!-- Script.ComplianceTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
